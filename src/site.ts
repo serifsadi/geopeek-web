@@ -1,15 +1,14 @@
 // Single source for release facts. Update on each release.
-// The DMG version and URL point at the v1.0.0 launch asset. Checked 2026-11-27:
-// GitHub has no v1.0.0 release yet. dmgSize and released stay the verified
-// v0.4.1 figures (2,780,712 bytes, published 2026-11-23). Recheck both before launch.
+// The DMG version and URL point at the v1.0.0 launch asset.
+// released is 2026-12-15, the v1.0.0 GitHub Release date. dmgSize stays 2.8 MB (2,789,547 bytes).
 export const SITE = {
   url: 'https://geopeek.app',
   name: 'GeoPeek',
   version: '1.0.0',
-  released: '2026-11-23',
+  released: '2026-12-15',
   dmgName: 'GeoPeek-1.0.0.dmg',
   dmgUrl: 'https://github.com/serifsadi/geopeek/releases/download/v1.0.0/GeoPeek-1.0.0.dmg',
-  dmgSize: '2.8 MB', // 2,780,712 bytes on v0.4.1; recheck GeoPeek-1.0.0.dmg before launch
+  dmgSize: '2.8 MB', // 2,789,547 bytes
   releasesUrl: 'https://github.com/serifsadi/geopeek/releases',
   releaseNotesUrl: 'https://github.com/serifsadi/geopeek/releases/tag/v1.0.0',
   macAppStoreUrl: 'https://apps.apple.com/app/id6839084436',
