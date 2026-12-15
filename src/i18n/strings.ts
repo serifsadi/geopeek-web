@@ -97,7 +97,7 @@ export const strings = {
       brewHint: 'If Homebrew asks you to trust the tap first, see',
       brewHintLink: 'Support',
       macBadge: 'Download on the Mac App Store',
-      macNote: 'Buying GeoPeek on the Mac App Store is a nice way to support it. It is a one-time purchase.',
+      macNote: 'Buying GeoPeek on the Mac App Store is a nice way to support it. It’s a one-time purchase.',
       copy: 'Copy',
       copied: 'Copied',
       copyLabel: 'Copy the Homebrew command',
