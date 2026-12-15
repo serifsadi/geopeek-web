@@ -44,12 +44,15 @@ const jsonld = {
       <h1 id="hero-title">{s.hero.title}</h1>
       <p class="hero-sub">{s.hero.sub}</p>
       <div class="hero-cta">
-        <a class="btn" href={SITE.dmgUrl}>
-          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8.5M4.5 7.5 8 11l3.5-3.5M3 13.5h10"/></svg>
-          {s.hero.download}
+        <a class="hero-badge" href={SITE.macAppStoreUrl}>
+          <img
+            src={lang === 'tr' ? '/badges/mac-app-store-black-tr.svg' : '/badges/mac-app-store-black-en.svg'}
+            alt={s.download.macBadge}
+            height="40"
+          />
         </a>
-        <a class="btn-ghost" href="#download">{s.hero.brew}</a>
       </div>
+      <p class="hero-free"><a href="#download">{s.hero.free}</a></p>
       <ul class="hero-facts">{s.hero.facts.map((f) => <li>{f}</li>)}</ul>
       <HeroScene lang={lang} />
     </div>
@@ -143,6 +146,16 @@ const jsonld = {
       </div>
       <div class="dl">
         <div class="dl-row">
+          <p class="dl-note">{s.download.macNote}</p>
+          <a class="dl-badge" href={SITE.macAppStoreUrl}>
+            <img
+              src={lang === 'tr' ? '/badges/mac-app-store-black-tr.svg' : '/badges/mac-app-store-black-en.svg'}
+              alt={s.download.macBadge}
+              height="40"
+            />
+          </a>
+        </div>
+        <div class="dl-row">
           <div>
             <h3>{s.download.dmg}</h3>
             <p class="dl-meta">{s.download.dmgMeta(SITE.version, SITE.dmgSize)}</p>
@@ -164,15 +177,6 @@ const jsonld = {
             <CopyCommand cmd={SITE.brew} copy={s.download.copy} copied={s.download.copied} label={s.download.copyLabel} />
           </div>
         </div>
-        <div class="dl-row">
-          <a class="dl-badge" href={SITE.macAppStoreUrl}>
-            <img
-              src={lang === 'tr' ? '/badges/mac-app-store-black-tr.svg' : '/badges/mac-app-store-black-en.svg'}
-              alt={s.download.macBadge}
-              height="40"
-            />
-          </a>
-        </div>
       </div>
       <p class="dl-req">{s.download.req} <a href={SITE.releaseNotesUrl}>{s.download.notes}</a></p>
       <p class="dl-help">{s.download.help}</p>
@@ -187,6 +191,12 @@ const jsonld = {
   .hero h1{font-size:clamp(40px,min(6vw,9svh),72px);line-height:1.02;letter-spacing:-.035em;margin-top:4px}
   .hero-sub{color:var(--muted);font-size:18px;line-height:1.5;max-width:720px;margin:14px auto 0;text-wrap:pretty}
   .hero-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+  /* Official Mac App Store badge, unmodified, at Apple's 40px on-screen minimum height. */
+  .hero-badge{display:inline-block;line-height:0;text-decoration:none}
+  .hero-badge img{display:block;width:auto;height:40px;max-width:none}
+  /* Nav Download is hidden at 760px and below, so the free link is only for narrow screens. */
+  .hero-free{display:none;margin:12px 0 0;font-size:14px}
+  .hero-free a{color:var(--muted)}
   .hero-facts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0;list-style:none;padding:0;margin:14px 0 0;color:var(--muted);font-size:14px}
   .hero-facts li+li::before{content:"·";margin:0 10px;color:var(--line-strong)}
 
@@ -241,11 +251,15 @@ const jsonld = {
   /* Official Mac App Store badge, unmodified. Height is Apple's 40px on-screen minimum.
      Clear space is one quarter of that height (10px). Row padding is 28px, so the
      borders and the rows above stay outside that space. No shadow, scale, or recolor. */
+  .dl-note{margin:0;color:var(--muted);font-size:15px}
   .dl-badge{grid-column:2;justify-self:end;line-height:0;text-decoration:none}
   .dl-badge img{display:block;width:auto;height:40px;max-width:none}
   .dl-req{margin-top:24px;font-size:15px}
   .dl-help{margin-top:8px;color:var(--muted);font-size:15px;max-width:760px}
 
+  @media (max-width:760px){
+    .hero-free{display:block}
+  }
   @media (max-width:860px){
     .row,.privacy{grid-template-columns:1fr;gap:24px}
     .row{padding:36px 0}
@@ -254,13 +268,12 @@ const jsonld = {
     .dl-row{grid-template-columns:1fr}
     .dl-act{justify-self:stretch}
     .dl-act .btn{width:100%}
-    .dl-badge{grid-column:1;justify-self:start}
+    .dl-badge{grid-column:1;justify-self:start;grid-row:2}
   }
   @media (max-width:560px){
     .hero{padding-top:32px}
     .hero-icon{width:64px;height:64px}
     .hero-sub{font-size:17px}
-    .hero-cta>*{flex:1 1 100%}
     .hero-facts{flex-direction:column;gap:2px}
     .hero-facts li+li::before{content:none}
     .more>div{grid-template-columns:1fr;gap:2px}
