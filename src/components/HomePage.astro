@@ -194,7 +194,8 @@ const jsonld = {
   /* Official Mac App Store badge, unmodified, at Apple's 40px on-screen minimum height. */
   .hero-badge{display:inline-block;line-height:0;text-decoration:none}
   .hero-badge img{display:block;width:auto;height:40px;max-width:none}
-  .hero-free{margin:12px 0 0;font-size:14px}
+  /* Nav Download is hidden at 760px and below, so the free link is only for narrow screens. */
+  .hero-free{display:none;margin:12px 0 0;font-size:14px}
   .hero-free a{color:var(--muted)}
   .hero-facts{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 0;list-style:none;padding:0;margin:14px 0 0;color:var(--muted);font-size:14px}
   .hero-facts li+li::before{content:"·";margin:0 10px;color:var(--line-strong)}
@@ -256,6 +257,9 @@ const jsonld = {
   .dl-req{margin-top:24px;font-size:15px}
   .dl-help{margin-top:8px;color:var(--muted);font-size:15px;max-width:760px}
 
+  @media (max-width:760px){
+    .hero-free{display:block}
+  }
   @media (max-width:860px){
     .row,.privacy{grid-template-columns:1fr;gap:24px}
     .row{padding:36px 0}
