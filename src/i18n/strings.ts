@@ -10,7 +10,7 @@ export const strings = {
     langSwitch: { label: 'Türkçe', title: 'Bu sayfayı Türkçe görüntüle' },
     meta: {
       homeTitle: 'GeoPeek: Quick Look for GeoJSON, KML, KMZ and GPX on Mac',
-      homeDesc: 'Select a GeoJSON, KML, KMZ or GPX file in Finder and press Space to see it on a map. A free, open source Mac app and Quick Look extension for macOS 15 or later.',
+      homeDesc: 'Select a GeoJSON, KML, KMZ or GPX file in Finder and press Space to see it on a map. An open source Mac app and Quick Look extension for macOS 15 or later.',
       supportTitle: 'Support · GeoPeek',
       supportDesc: 'Help for GeoPeek: turning on the Quick Look preview, Homebrew, the basemap, default apps, and when to use QGIS instead.',
       privacyTitle: 'Privacy · GeoPeek',
@@ -186,7 +186,7 @@ export const strings = {
     langSwitch: { label: 'English', title: 'View this page in English' },
     meta: {
       homeTitle: 'GeoPeek: Mac için GeoJSON, KML, KMZ ve GPX Quick Look',
-      homeDesc: 'Finder’da bir GeoJSON, KML, KMZ veya GPX dosyası seç, Space’e bas, haritada gör. macOS 15 ve üzeri için ücretsiz, açık kaynak Mac uygulaması ve Quick Look eklentisi.',
+      homeDesc: 'Finder’da bir GeoJSON, KML, KMZ veya GPX dosyası seç, Space’e bas, haritada gör. macOS 15 ve üzeri için açık kaynak Mac uygulaması ve Quick Look eklentisi.',
       supportTitle: 'Destek · GeoPeek',
       supportDesc: 'GeoPeek yardım: Quick Look önizlemesini açmak, Homebrew, altlık harita, varsayılan uygulama ve QGIS ne zaman daha uygun.',
       privacyTitle: 'Gizlilik · GeoPeek',
