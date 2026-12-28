@@ -16,7 +16,7 @@
 | macOS 15.0 or later | README Requirements, project.pbxproj MACOSX_DEPLOYMENT_TARGET = 15.0 |
 | Universal (Apple silicon and Intel) | `file` on GeoPeek 0.4.1 DMG binaries: x86_64 + arm64 for app and both extensions |
 | Signed and notarized | CHANGELOG 0.3.0 (Developer ID, release script notarizes); 0.4.1 app has a stapled ticket |
-| Download version 1.0.1, disk image GeoPeek-1.0.1.dmg, 4.2 MB | `src/site.ts`. Size measured on the notarized 1.0.1 disk image (4,233,933 bytes). `released` is set on release day |
+| Download version 1.0.1, disk image GeoPeek-1.0.1.dmg, 4.2 MB | `src/site.ts`. Size measured on the notarized 1.0.1 disk image (4,233,933 bytes). `released` is the GitHub Release date |
 | `brew install --cask serifsadi/geopeek/geopeek`, `brew trust --cask ...` | homebrew-geopeek README, app README Troubleshooting |
 | Files read locally, not uploaded; map background requests to tiles.openfreemap.org without file contents | README Privacy. Site no longer says these are the *only* requests (README also notes attribution links and the MapLibre logo open in the browser) |
 | App and QL extension sandboxed, user-selected read-only, network client | entitlements files |

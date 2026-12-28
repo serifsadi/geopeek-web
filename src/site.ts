@@ -1,11 +1,11 @@
 // Single source for release facts. Update on each release.
 // The DMG version and URL point at the v1.0.1 release asset. dmgSize is 4.2 MB (4,233,933 bytes).
-// released is still the v1.0.0 date. Set it to the v1.0.1 GitHub Release date on release day.
+// released is the v1.0.1 GitHub Release date.
 export const SITE = {
   url: 'https://geopeek.app',
   name: 'GeoPeek',
   version: '1.0.1',
-  released: '2026-12-15',
+  released: '2026-12-28',
   dmgName: 'GeoPeek-1.0.1.dmg',
   dmgUrl: 'https://github.com/serifsadi/geopeek/releases/download/v1.0.1/GeoPeek-1.0.1.dmg',
   dmgSize: '4.2 MB', // 4,233,933 bytes
