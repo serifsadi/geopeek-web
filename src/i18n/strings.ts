@@ -266,7 +266,7 @@ export const strings = {
       title: 'GeoPeek’i indir.',
       lead: 'MIT lisansıyla açık kaynak.',
       dmg: 'Disk görüntüsü',
-      dmgMeta: (v: string, size: string) => `Sürüm ${v} · ${size} · İmzalı ve notarize edilmiş`,
+      dmgMeta: (v: string, size: string) => `Sürüm ${v} · ${size.replace('.', ',')} · İmzalı ve notarize edilmiş`,
       dmgBtn: 'DMG’yi indir',
       dmgHint: 'Disk görüntüsünü aç, GeoPeek’i Uygulamalar klasörüne sürükle.',
       brew: 'Homebrew',
