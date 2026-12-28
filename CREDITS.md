@@ -24,7 +24,8 @@ The Finder captures show all five file names. The old Zoning_District images (un
 - Rendered by MapLibre GL JS 5.24.1 (BSD-3-Clause) inside GeoPeek.
 
 ## Captures
-`scene-finder-*` and the column video: GeoPeek 1.0.1, Retina 2x, 2026-12-28. The video is trimmed and its window corners are filled
+`scene-finder-*` and the column video: GeoPeek 1.0.1, Retina 2x, 2026-12-28. The frames where a map is still loading are
+cut from the video, and its window corners are filled
 with the window color. The other captures: GeoPeek 0.4.1 (build 4), window-only `screencapture -o`, Retina 2x, 2026-11-24. No retouching.
 The Quick Look title bar (system "Open with ..." button for the default app) is clipped by CSS layout in the hero
 and the social image, not edited in the files.
